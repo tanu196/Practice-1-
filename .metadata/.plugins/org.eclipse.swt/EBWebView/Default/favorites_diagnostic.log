@@ -1098,3 +1098,22 @@
 2026-11-17 05:38:51.704: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-11-17 05:38:51.704: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-11-17 12:58:24.612: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:23:57.427: [INFO] CurrentProfilePath: C:\pleiades\2026-03\eclipse\Practice1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 04:23:57.427: [INFO] Profiles total count: 1
+2026-12-04 04:23:57.427: [INFO] Profile: name=プロファイル 1 path=C:\pleiades\2026-03\eclipse\Practice1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-11T02:15:37.774Z
+2026-12-04 04:23:57.427: [INFO] LastUsedProfileDir: C:\pleiades\2026-03\eclipse\Practice1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 04:23:57.427: [INFO] MostRecentlyActiveProfile: name=プロファイル 1 path=C:\pleiades\2026-03\eclipse\Practice1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-11T02:15:37.774Z
+2026-12-04 04:23:57.427: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 04:23:57.427: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 04:23:57.427: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 04:23:57.427: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:24:02.607: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 06:06:16.025: [INFO] CurrentProfilePath: C:\pleiades\2026-03\eclipse\Practice1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 06:06:16.025: [INFO] Profiles total count: 1
+2026-12-04 06:06:16.025: [INFO] Profile: name=プロファイル 1 path=C:\pleiades\2026-03\eclipse\Practice1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-11T02:15:37.774Z
+2026-12-04 06:06:16.025: [INFO] LastUsedProfileDir: C:\pleiades\2026-03\eclipse\Practice1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 06:06:16.025: [INFO] MostRecentlyActiveProfile: name=プロファイル 1 path=C:\pleiades\2026-03\eclipse\Practice1\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-11T02:15:37.774Z
+2026-12-04 06:06:16.025: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 06:06:16.025: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 06:06:16.025: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 06:06:16.025: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

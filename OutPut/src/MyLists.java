@@ -9,6 +9,4 @@ public final class MyLists{
 	public static <E> List<E> of(E...elements){
 		return new ArrayList<>(Arrays.asList(elements));
 	}
-	
-	
 }
